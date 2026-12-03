@@ -38,6 +38,9 @@ html {
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   font-family: Arial, sans-serif;
   line-height: 1.5;
   color: var(--color-text);
@@ -51,10 +54,16 @@ footer {
 }
 
 header {
+  flex-shrink: 0;
   background-color: var(--color-surface);
 }
 
+main {
+  flex: 1 0 auto;
+}
+
 footer {
+  flex-shrink: 0;
   background-color: var(--color-surface);
 }
 
@@ -229,6 +238,11 @@ a:focus-visible {
 .product-card .button {
   margin-top: auto;
   align-self: flex-start;
+}
+
+/* Скрытые фильтрацией карточки */
+.product-card[hidden] {
+  display: none;
 }
 
 .photo {
